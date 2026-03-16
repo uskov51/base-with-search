@@ -1,0 +1,4 @@
+Ivanov Ivan;101;20;1
+Sidorova Anna;102;19;1
+Kuznetsov Alexey;103;22;2
+Smirnova Maria;101;20;1
